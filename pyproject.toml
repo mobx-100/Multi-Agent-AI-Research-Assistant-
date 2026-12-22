@@ -1,0 +1,26 @@
+[project]
+name = "research"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mobx-100", email = "gauravgupta73sd@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "colorama>=0.4.6",
+    "dotenv>=0.9.9",
+    "groq>=1.7.0",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.3.5",
+    "langgraph-cli[inemen,inmem]>=0.5.2",
+]
+
+[project.scripts]
+research = "research:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
